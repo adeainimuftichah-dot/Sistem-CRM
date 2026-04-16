@@ -1,0 +1,8 @@
+{
+  "name": "Hepy Mart POS",
+  "description": "A high-performance Point of Sale (POS) system designed specifically for Indonesian grocery stores (Toko Kelontong), featuring quick-access products, barcode scanning integration, and automated change calculation.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
